@@ -1,10 +1,44 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    background-color: #FFFDF5;
+    color: #111111;
   }
+
   body {
+    background-color: #FFFDF5;
+    color: #111111;
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.bg-dot-grid {
+  background-color: #FFFDF5;
+  background-image: radial-gradient(rgba(17, 17, 17, 0.16) 1.4px, transparent 1.4px);
+  background-size: 22px 22px;
+}
+
+.bg-dot-grid-cobalt {
+  background-color: #2563EB;
+  background-image: radial-gradient(rgba(255, 253, 245, 0.22) 1.4px, transparent 1.4px);
+  background-size: 22px 22px;
 }

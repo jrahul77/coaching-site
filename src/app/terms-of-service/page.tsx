@@ -1,6 +1,5 @@
 import { FileText } from "lucide-react";
 import { fetchPageData } from "@/lib/api";
-import { APP_CONFIG } from "@/lib/defaults";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
@@ -11,17 +10,19 @@ export default async function TermsOfServicePage() {
   const { cms, connected, apiBaseUrl } = await fetchPageData("terms-of-service");
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
+    <div className="min-h-screen flex flex-col bg-[#FFFDF5] text-[#111111]">
       <Navbar cms={cms} connected={connected} apiBaseUrl={apiBaseUrl} />
 
       <main className="flex-1">
-        <section className={`bg-gradient-to-br ${APP_CONFIG.theme.heroBg} text-white py-14`}>
+        <section className="bg-dot-grid border-b-2 border-[#111111] py-14">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white/80 mb-3">
+            <div className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider bg-[#DBEAFE] text-[#111111] border-2 border-[#111111] shadow-[3px_3px_0px_#111111] px-3.5 py-1 rounded-full mb-4 rotate-1">
               <FileText className="w-4 h-4" /> Service Agreement
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold">Terms of Service</h1>
-            <p className="text-white/80 mt-2 text-sm">
+            <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#111111]">
+              Terms of Service
+            </h1>
+            <p className="font-mono text-[#111111]/75 mt-2.5 text-xs sm:text-sm font-bold">
               {cms.site_name} · Managed via Laravel Website CMS
             </p>
           </div>
@@ -29,7 +30,7 @@ export default async function TermsOfServicePage() {
 
         <section className="py-12">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-xs">
+            <div className="bg-white rounded-2xl border-2 border-[#111111] p-6 sm:p-10 shadow-[6px_6px_0px_#111111]">
               <MarkdownRenderer content={cms.terms_of_service_content} />
             </div>
           </div>

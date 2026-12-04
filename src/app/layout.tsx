@@ -1,15 +1,29 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Space_Grotesk, DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
-const fontSans = Plus_Jakarta_Sans({
+const fontDisplay = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["500", "700"],
+  variable: "--font-display",
+});
+
+const fontBody = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-body",
+});
+
+const fontMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["500", "700"],
+  variable: "--font-mono",
 });
 
 export const metadata: Metadata = {
   title: "thrumble.coaching — Multi-Branch Coaching Institute & Learning Excellence ERP",
-  description: "Explore live courses, upcoming classroom and hybrid batches, verified student placements, and instant counselling \u2014 connected directly to our thrumble.coaching Institute ERP.",
+  description:
+    "Explore live courses, upcoming classroom and hybrid batches, verified student placements, and instant counselling — connected directly to our thrumble.coaching Institute ERP.",
 };
 
 export default function RootLayout({
@@ -18,8 +32,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${fontSans.className} bg-white text-slate-900 antialiased`}>
+    <html
+      lang="en"
+      className={`${fontDisplay.variable} ${fontBody.variable} ${fontMono.variable}`}
+    >
+      <body className="font-sans bg-[#FFFDF5] text-[#111111] antialiased selection:bg-[#FACC15] selection:text-[#111111]">
         {children}
       </body>
     </html>

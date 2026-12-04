@@ -7,15 +7,15 @@ export const APP_CONFIG = {
   frontendPort: 3002,
   navShowcaseLabel: "Courses & Batches",
   theme: {
-  "heroBg": "from-[#1E1B4B] via-[#312E81] to-[#3730A3]",
-  "accentBg": "bg-amber-500 hover:bg-amber-600 text-slate-950",
-  "accentText": "text-amber-600",
-  "accentSoft": "bg-amber-50 text-amber-900 border-amber-200",
-  "badgeDark": "bg-amber-400/15 text-amber-300 border-amber-400/30",
-  "surfaceTint": "bg-indigo-50/40",
-  "primaryHex": "#312E81",
-  "accentHex": "#D97706"
-},
+    "heroBg": "from-[#FFFDF5] via-[#FFFDF5] to-[#FEF9C3]",
+    "accentBg": "bg-[#2563EB] hover:bg-[#1D4ED8] text-white border-2 border-[#111111] shadow-[4px_4px_0px_#111111] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#111111]",
+    "accentText": "text-[#2563EB]",
+    "accentSoft": "bg-[#FACC15] text-[#111111] border-[#111111]",
+    "badgeDark": "bg-[#FACC15] text-[#111111] border-[#111111]",
+    "surfaceTint": "bg-[#FFFDF5]",
+    "primaryHex": "#2563EB",
+    "accentHex": "#FACC15"
+  },
   inquiryTypes: [
   {
     "value": "demo_class",
@@ -246,8 +246,8 @@ export const DEFAULT_CMS: CmsContent = {
     "twitter": "https://x.com/coaching_erp",
     "instagram": "https://instagram.com/coaching.erp"
   },
-  "primary_color": "#312E81",
-  "accent_color": "#D97706"
+  "primary_color": "#2563EB",
+  "accent_color": "#FACC15"
 };
 
 export const FALLBACK_ERP: Record<string, any> = {

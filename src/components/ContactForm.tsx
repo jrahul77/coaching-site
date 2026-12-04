@@ -93,35 +93,43 @@ export function ContactForm() {
     }
   }
 
+  const inputClasses =
+    "w-full rounded-xl border-2 border-[#111111] bg-[#FFFDF5] px-3.5 py-2.5 text-sm font-medium text-[#111111] placeholder:text-[#111111]/45 focus:outline-none focus:bg-white focus:shadow-[3px_3px_0px_#2563EB] transition-shadow";
+
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5"
+      className="bg-white rounded-2xl border-2 border-[#111111] p-6 sm:p-8 shadow-[6px_6px_0px_#111111] space-y-5"
     >
-      <div>
-        <h2 className="text-xl font-bold text-slate-900">Send Us an Inquiry</h2>
-        <p className="text-sm text-slate-500 mt-1">
+      <div className="pb-4 border-b-2 border-[#111111]">
+        <span className="inline-block font-mono text-[11px] font-bold uppercase tracking-wider bg-[#FACC15] text-[#111111] border-2 border-[#111111] px-2.5 py-0.5 rounded-full mb-2 -rotate-1">
+          Instant Counselling Desk
+        </span>
+        <h2 className="font-display text-2xl font-bold text-[#111111]">
+          Send Us an Inquiry
+        </h2>
+        <p className="text-sm text-[#111111]/75 mt-1 font-medium">
           Every submission is logged immediately in the {APP_CONFIG.brand} Laravel Admin Panel under Contact Inquiries.
         </p>
       </div>
 
       {result && (
         <div
-          className={`rounded-xl p-4 border flex items-start gap-3 text-sm ${
+          className={`rounded-xl p-4 border-2 border-[#111111] shadow-[4px_4px_0px_#111111] flex items-start gap-3 text-sm ${
             result.type === "success"
-              ? "bg-emerald-50 border-emerald-200 text-emerald-900"
-              : "bg-rose-50 border-rose-200 text-rose-900"
+              ? "bg-[#D1FAE5] text-[#111111]"
+              : "bg-[#FCE7F3] text-[#111111]"
           }`}
         >
           {result.type === "success" ? (
-            <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <CheckCircle2 className="w-5 h-5 text-[#111111] shrink-0 mt-0.5" />
           ) : (
-            <AlertCircle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
+            <AlertCircle className="w-5 h-5 text-[#111111] shrink-0 mt-0.5" />
           )}
           <div>
-            <div className="font-semibold">{result.message}</div>
+            <div className="font-bold">{result.message}</div>
             {result.ref && (
-              <div className="text-xs mt-1 font-mono bg-white/80 inline-block px-2 py-0.5 rounded border border-emerald-200">
+              <div className="text-xs mt-1.5 font-mono font-bold bg-white inline-block px-2.5 py-1 rounded-md border-2 border-[#111111]">
                 Reference ID: {result.ref}
               </div>
             )}
@@ -131,7 +139,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
             Full Name *
           </label>
           <input
@@ -140,11 +148,11 @@ export function ContactForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your full name"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClasses}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
             Email Address *
           </label>
           <input
@@ -153,11 +161,11 @@ export function ContactForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClasses}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
             Phone Number
           </label>
           <input
@@ -165,11 +173,11 @@ export function ContactForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClasses}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
             Organization / Affiliation
           </label>
           <input
@@ -177,20 +185,20 @@ export function ContactForm() {
             value={organization}
             onChange={(e) => setOrganization(e.target.value)}
             placeholder="Company, family, or institute name"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClasses}
           />
         </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="sm:col-span-2">
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
             Inquiry Category
           </label>
           <select
             value={inquiryType}
             onChange={(e) => setInquiryType(e.target.value)}
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClasses}
           >
             {APP_CONFIG.inquiryTypes.map((t) => (
               <option key={t.value} value={t.value}>
@@ -202,7 +210,7 @@ export function ContactForm() {
 
         {APP_CONFIG.extraFields.map((field) => (
           <div key={field.key}>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
               {field.label}
             </label>
             <input
@@ -212,14 +220,14 @@ export function ContactForm() {
                 setExtra((prev) => ({ ...prev, [field.key]: e.target.value }))
               }
               placeholder={field.placeholder}
-              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+              className={inputClasses}
             />
           </div>
         ))}
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+        <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
           Subject *
         </label>
         <input
@@ -228,12 +236,12 @@ export function ContactForm() {
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
           placeholder="How can our team assist you?"
-          className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+          className={inputClasses}
         />
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+        <label className="block font-mono text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">
           Message *
         </label>
         <textarea
@@ -243,14 +251,14 @@ export function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Share relevant details, preferred dates, or questions..."
-          className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+          className={inputClasses}
         />
       </div>
 
       <button
         type="submit"
         disabled={submitting}
-        className={`w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold shadow-sm transition disabled:opacity-60 ${APP_CONFIG.theme.accentBg}`}
+        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold bg-[#2563EB] hover:bg-[#1D4ED8] text-white border-2 border-[#111111] shadow-[4px_4px_0px_#111111] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#111111] transition-all disabled:opacity-60 cursor-pointer"
       >
         {submitting ? (
           <>
