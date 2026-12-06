@@ -21,9 +21,9 @@ const fontMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.coaching — Multi-Branch Coaching Institute & Learning Excellence ERP",
+  title: "thrumble.coaching — US Test Prep, Academic Mentorship & Career Academy ERP",
   description:
-    "Explore live courses, upcoming classroom and hybrid batches, verified student placements, and instant counselling — connected directly to our thrumble.coaching Institute ERP.",
+    "Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 academic advising — connected directly to our thrumble.coaching Academy ERP.",
 };
 
 export default function RootLayout({

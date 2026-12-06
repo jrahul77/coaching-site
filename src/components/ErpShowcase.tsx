@@ -120,15 +120,15 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
                 <div className="pt-4 border-t-2 border-[#111111] flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <div className="font-mono text-[10px] uppercase tracking-wider text-[#111111]/65 font-bold">
-                      Total Course Fee (Incl. GST)
+                      Total Program Tuition (USD)
                     </div>
                     <div className="font-mono text-xl font-bold text-[#111111] mt-0.5">
-                      ₹{Number(c.total_fee || c.base_fee || 0).toLocaleString("en-IN")}
+                      ${Number(c.total_fee || c.base_fee || 0).toLocaleString("en-US")}
                     </div>
                   </div>
                   <Link
                     href={`/contact?type=demo_class&subject=${encodeURIComponent(
-                      `Demo & Admission Enquiry: ${c.name}`
+                      `Demo & Admissions Inquiry: ${c.name}`
                     )}`}
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-bold bg-[#2563EB] hover:bg-[#1D4ED8] text-white border-2 border-[#111111] shadow-[4px_4px_0px_#111111] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#111111] transition-all"
                   >
@@ -212,7 +212,10 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
                 } rounded-2xl border-2 border-[#111111] p-6 shadow-[5px_5px_0px_#111111] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[3px_3px_0px_#111111] transition-all`}
               >
                 <div className="inline-block font-mono text-xs font-bold uppercase text-[#111111] bg-[#34D399] border-2 border-[#111111] shadow-[2px_2px_0px_#111111] px-3 py-1 rounded-full mb-4 -rotate-1">
-                  ₹{p.annual_package_lpa} LPA Package
+                  {Number(p.annual_package_lpa) >= 1000
+                    ? `$${Number(p.annual_package_lpa).toLocaleString("en-US")}/yr`
+                    : `$${p.annual_package_lpa}K/yr`}{" "}
+                  Offer
                 </div>
                 <h3 className="font-display font-bold text-[#111111] text-xl">
                   {p.company_name}
@@ -248,7 +251,7 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
             href="/contact"
             className="px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#FEF08A] text-[#111111] border-2 border-[#FFFDF5] shadow-[4px_4px_0px_#FFFDF5] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_#FFFDF5] text-xs font-bold transition-all"
           >
-            Visit Nearest Branch
+            Visit Nearest Center
           </Link>
         </div>
       )}

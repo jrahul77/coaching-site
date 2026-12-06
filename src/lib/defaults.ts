@@ -19,73 +19,73 @@ export const APP_CONFIG = {
   inquiryTypes: [
   {
     "value": "demo_class",
-    "label": "Book a Free Demo Class"
+    "label": "Book a Free Trial Session"
   },
   {
     "value": "admission_enquiry",
-    "label": "Course Admission & Fee Enquiry"
+    "label": "Program Admissions & Tuition Inquiry"
   },
   {
     "value": "scholarship_test",
-    "label": "Merit Scholarship Test"
+    "label": "Merit Scholarship & Diagnostic Exam"
   },
   {
     "value": "counselling",
-    "label": "1-on-1 Academic Counselling"
+    "label": "1-on-1 Academic Advising"
   },
   {
     "value": "general",
-    "label": "General Institute Inquiry"
+    "label": "General Academy Inquiry"
   }
 ],
   extraFields: [
   {
     "key": "course_interest",
-    "label": "Course / Program of Interest",
-    "placeholder": "e.g., Full-Stack Engineering / JEE / UPSC"
+    "label": "Program / Exam of Interest",
+    "placeholder": "e.g., SAT / ACT / MCAT / LSAT / Full-Stack AI"
   },
   {
     "key": "preferred_mode",
     "label": "Preferred Study Mode",
-    "placeholder": "Classroom / Hybrid / Live Online"
+    "placeholder": "In-Person / Hybrid / Live Online"
   }
 ],
   workflowSteps: [
   {
     "step": "01",
-    "title": "Free Counselling & Demo",
-    "desc": "Meet an academic mentor and attend a live demo session to evaluate teaching rigor."
+    "title": "Free Advising & Diagnostic",
+    "desc": "Meet an academic mentor, take a baseline diagnostic, and attend a live trial session."
   },
   {
     "step": "02",
-    "title": "Batch & LMS Enrollment",
-    "desc": "Select your convenient morning, evening, or weekend cohort with flexible installments."
+    "title": "Cohort & LMS Enrollment",
+    "desc": "Select your convenient morning, evening, or weekend cohort with flexible monthly installments."
   },
   {
     "step": "03",
-    "title": "Weekly CBT Tests & Mentoring",
-    "desc": "Benchmark progress through timed mock exams, analytics dashboards, and doubt clinics."
+    "title": "Weekly Practice Tests & Coaching",
+    "desc": "Benchmark score gains through timed digital mock exams, analytics dashboards, and 1-on-1 office hours."
   },
   {
     "step": "04",
-    "title": "Placement & Rank Achievement",
-    "desc": "Unlock mock interviews, recruiter drives, and verifiable digital completion certificates."
+    "title": "Top-20 Admits & Career Outcomes",
+    "desc": "Unlock admissions essay reviews, technical mock interviews, and verified digital completion credentials."
   }
 ],
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
   "site_name": "thrumble.coaching",
-  "tagline": "Multi-Branch Coaching Institute & Learning Excellence ERP",
+  "tagline": "US Test Prep, Academic Mentorship & Career Academy ERP",
   "logo_text": "thrumble.coaching",
-  "announcement_bar": "Admissions Open for 2026-27 Batches \u2014 Book a Free Live Demo Class & Merit Scholarship Test!",
+  "announcement_bar": "Fall & Spring 2026 Cohorts Open \u2014 Book a Free Live Trial Class & Diagnostic Scholarship Assessment!",
   "announcement_active": true,
-  "hero_badge": "Live Multi-Branch Academy \u2022 Real-Time Batch & LMS ERP",
-  "hero_title": "Launch Top Ranks & High-Growth Careers with Structured Mentorship",
-  "hero_subtitle": "Explore live courses, upcoming classroom and hybrid batches, verified student placements, and instant counselling \u2014 connected directly to our thrumble.coaching Institute ERP.",
-  "hero_cta_text": "Book Free Demo Class",
+  "hero_badge": "Multi-Campus US Academy \u2022 Real-Time Cohort & LMS ERP",
+  "hero_title": "Achieve 99th-Percentile Scores & High-Growth Careers with Structured Mentorship",
+  "hero_subtitle": "Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 advising \u2014 connected directly to our thrumble.coaching Academy ERP.",
+  "hero_cta_text": "Book Free Trial Class",
   "hero_cta_link": "/contact",
-  "hero_secondary_cta_text": "Browse Live Courses",
+  "hero_secondary_cta_text": "Browse Live Programs",
   "hero_secondary_cta_link": "#erp-showcase",
   "hero_image_url": "",
   "stats_json": [
@@ -95,152 +95,152 @@ export const DEFAULT_CMS: CmsContent = {
       "suffix": "+"
     },
     {
-      "label": "Placement & Selection Rate",
+      "label": "Target Score & Placement Rate",
       "value": "94",
       "suffix": "%"
     },
     {
-      "label": "Active Study Branches",
+      "label": "US Learning Centers",
       "value": "12",
       "suffix": ""
     },
     {
-      "label": "Expert Faculty Mentors",
+      "label": "Ivy & Industry Mentors",
       "value": "140",
       "suffix": "+"
     }
   ],
-  "features_section_title": "Why Toppers & Learners Choose Our Academy",
-  "features_section_subtitle": "Every classroom, mentor, mock test, and fee installment runs seamlessly on our institute ERP.",
+  "features_section_title": "Why High Achievers Choose Our Academy",
+  "features_section_subtitle": "Every classroom, mentor, practice exam, and tuition installment runs seamlessly on our academy ERP.",
   "features_json": [
     {
-      "title": "Structured Courses & Syllabi",
-      "description": "Industry-aligned curricula with transparent durations, delivery modes, and GST-compliant fee plans.",
+      "title": "Structured Curricula & Syllabi",
+      "description": "Exam-aligned SAT, ACT, MCAT, LSAT, and tech curricula with transparent durations and USD tuition plans.",
       "icon": "book-open",
       "badge": "Curriculum"
     },
     {
-      "title": "Live Classroom & Hybrid Batches",
-      "description": "Morning, evening, and weekend cohorts with real-time seat capacity and mentor allocation.",
+      "title": "In-Person & Hybrid Cohorts",
+      "description": "Morning, evening, and weekend cohorts across Boston, Austin, and live online with real-time seat tracking.",
       "icon": "users",
       "badge": "Flexible"
     },
     {
-      "title": "Interactive Demo Classes",
-      "description": "Experience faculty teaching style firsthand through scheduled online and campus demo sessions.",
+      "title": "Interactive Trial Sessions",
+      "description": "Experience instructor rigor firsthand through scheduled live online and on-campus trial sessions.",
       "icon": "presentation",
       "badge": "Try Free"
     },
     {
-      "title": "Weekly Mock Exams & Analytics",
-      "description": "Timed CBT tests, percentile ranking, and topic-wise performance feedback inside our LMS.",
+      "title": "Weekly Digital Mock Exams",
+      "description": "Adaptive computer-based tests, percentile score projections, and topic-wise analytics inside our LMS.",
       "icon": "award",
       "badge": "Assessment"
     },
     {
-      "title": "Dedicated Placement Cell",
-      "description": "Verified hiring drives, resume clinics, mock interviews, and transparent placement packages.",
+      "title": "Dedicated Career & Admits Desk",
+      "description": "Verified hiring partners, resume clinics, mock interviews, and Ivy League / Top-20 admissions guidance.",
       "icon": "briefcase",
-      "badge": "Careers"
+      "badge": "Outcomes"
     },
     {
       "title": "Parent & Student Portal",
-      "description": "Track attendance, study materials, assignments, fee receipts, and digital certificates online.",
+      "description": "Track attendance, study guides, practice scores, tuition receipts, and digital certificates online.",
       "icon": "graduation-cap",
       "badge": "Connected"
     }
   ],
-  "showcase_title": "Live Courses, Active Batches & Verified Placements",
-  "showcase_subtitle": "Synced directly from our thrumble.coaching ERP database \u2014 filter active courses, inspect upcoming batch timings, and view student placement outcomes.",
+  "showcase_title": "Live Programs, Active Cohorts & Verified Outcomes",
+  "showcase_subtitle": "Synced directly from our thrumble.coaching ERP database \u2014 filter active programs, inspect upcoming cohort schedules, and view graduate career offers.",
   "testimonials_json": [
     {
-      "name": "Sneha Patil",
+      "name": "Emily Carter",
       "role": "Software Engineer",
-      "organization": "Placed at Infosys Digital",
-      "quote": "The structured batches, weekly mock exams, and mentor code reviews gave me the confidence to crack three technical offers.",
+      "organization": "Placed at Stripe ($132K Offer)",
+      "quote": "The structured cohorts, weekly system design reviews, and mentor code critiques gave me the confidence to land three competitive US tech offers.",
       "rating": 5
     },
     {
-      "name": "Rohan Verma",
-      "role": "AIR 142 Qualifier",
-      "organization": "Engineering Entrance Batch",
-      "quote": "Daily attendance tracking, curated study notes, and instant doubt-clearing kept my preparation completely disciplined.",
+      "name": "Lucas Romero",
+      "role": "1580 SAT & AP Scholar",
+      "organization": "Admitted to MIT & Columbia",
+      "quote": "Adaptive practice tests, curated study modules, and weekly 1-on-1 office hours raised my SAT score by 240 points in four months.",
       "rating": 5
     },
     {
-      "name": "Priyanka Nair",
+      "name": "Hannah O'Connor",
       "role": "Parent",
-      "organization": "Foundation Program",
-      "quote": "Transparent fee schedules and regular progress reports from the ERP portal gave our family complete peace of mind.",
+      "organization": "Honors SAT & AP Prep Cohort",
+      "quote": "Transparent USD tuition schedules and weekly progress reports from the parent portal gave our family complete peace of mind.",
       "rating": 5
     }
   ],
   "faq_json": [
     {
-      "question": "Are the courses and batch timings shown here live?",
-      "answer": "Yes! Every course, category, batch schedule, branch address, and placement highlight is fetched live from our thrumble.coaching Laravel ERP."
+      "question": "Are the programs and cohort schedules shown here live?",
+      "answer": "Yes! Every program, category, cohort schedule, learning center address, and outcome highlight is fetched live from our thrumble.coaching Laravel ERP."
     },
     {
-      "question": "How do I book a free demo class or counselling session?",
-      "answer": "Use our Contact page and select 'Demo Class / Admission Enquiry'. Our counsellors receive it immediately inside the ERP Admin Panel."
+      "question": "How do I book a free trial class or advising session?",
+      "answer": "Use our Contact page and select 'Book a Free Trial Session'. Our academic advisors receive it immediately inside the ERP Admin Panel."
     },
     {
-      "question": "Do you offer installment options for course fees?",
-      "answer": "Yes, our institute supports flexible fee installment plans managed transparently through our ERP fee desk."
+      "question": "Do you offer monthly installment options and scholarships?",
+      "answer": "Yes, we offer 0% monthly tuition installment plans and merit scholarships up to $1,500 managed transparently through our ERP tuition desk."
     },
     {
-      "question": "Are digital study materials and recordings included?",
-      "answer": "Every enrolled student receives LMS access to syllabus PDFs, assignments, practice tests, and revision notes."
+      "question": "Are digital study guides and class recordings included?",
+      "answer": "Every enrolled student receives LMS access to syllabus PDFs, full-length adaptive practice tests, class recordings, and revision notes."
     }
   ],
-  "cta_banner_title": "Take the First Step Toward Your Target Rank",
-  "cta_banner_subtitle": "Talk to an academic counsellor today and reserve your seat in the next upcoming batch.",
-  "cta_banner_button_text": "Request Counselling Call",
+  "cta_banner_title": "Take the First Step Toward Your Dream Score & Career",
+  "cta_banner_subtitle": "Speak with an academic advisor today and reserve your seat in the next upcoming cohort.",
+  "cta_banner_button_text": "Request Advising Call",
   "cta_banner_button_link": "/contact",
   "about_title": "About thrumble.coaching Academy",
-  "about_subtitle": "Empowering ambitious learners across branches with disciplined mentorship and modern learning technology.",
-  "about_story": "Built on a culture of measurable outcomes, thrumble.coaching combines veteran faculty mentors with an integrated Institute ERP covering enquiries, demo classes, batch scheduling, attendance, online exams, LMS materials, and placement tracking. Across our campuses and online cohorts, thousands of students achieve top competitive ranks and corporate placements every year.",
-  "mission": "To make high-impact mentorship, structured testing, and career-ready training accessible across every branch and digital classroom.",
-  "vision": "To be the most trusted coaching ecosystem where transparent academic analytics accelerate every student's personal best.",
+  "about_subtitle": "Empowering ambitious US students across campuses with disciplined mentorship and modern learning technology.",
+  "about_story": "Built on a culture of measurable score gains and career outcomes, thrumble.coaching combines veteran Ivy League and industry mentors with an integrated Academy ERP covering admissions inquiries, trial classes, cohort scheduling, attendance, adaptive exams, LMS materials, and career tracking. Across our US learning centers and live online cohorts, thousands of students earn Top-20 university admissions and $120K+ career offers every year.",
+  "mission": "To make high-impact mentorship, adaptive exam analytics, and career-ready training accessible across every US campus and digital classroom.",
+  "vision": "To be the most trusted US test prep and mentorship ecosystem where transparent academic analytics accelerate every student's personal best.",
   "values_json": [
     {
       "title": "Outcome Obsession",
-      "description": "Every syllabus milestone and mock test is engineered for verifiable exam and career success."
+      "description": "Every syllabus milestone and adaptive practice test is engineered for verifiable score and career gains."
     },
     {
       "title": "Personal Mentorship",
-      "description": "Small batch ratios ensuring individual doubt resolution and weekly feedback."
+      "description": "Small cohort ratios ensuring individualized office hours and weekly performance feedback."
     },
     {
       "title": "Complete Transparency",
-      "description": "Clear fee structures, published placement records, and open parent communication."
+      "description": "Clear USD tuition structures, verified outcome records, and open parent communication."
     }
   ],
   "team_json": [
     {
-      "name": "Prof. Siddharth Rao",
+      "name": "Prof. Daniel Whitmore",
       "role": "Academic Director",
-      "bio": "15 years mentoring national exam toppers and designing outcome-driven curricula."
+      "bio": "15 years mentoring 99th-percentile SAT, MCAT, and GRE scorers and designing adaptive curricula."
     },
     {
-      "name": "Neha Kulkarni",
-      "role": "Head of Student Counselling",
-      "bio": "Guides learners on course selection, scholarships, and tailored study roadmaps."
+      "name": "Claire Bennett",
+      "role": "Head of Academic Advising",
+      "bio": "Guides students and families on test prep strategy, merit scholarships, and Top-20 college roadmaps."
     },
     {
-      "name": "Vikramaditya Mehta",
-      "role": "Director of Placements & LMS",
-      "bio": "Leads corporate hiring partnerships and digital assessment infrastructure."
+      "name": "Jordan Kim",
+      "role": "Director of Career Outcomes & LMS",
+      "bio": "Leads US employer hiring partnerships and our adaptive digital testing infrastructure."
     }
   ],
   "contact_email": "admissions@thrumble-coaching.com",
-  "contact_phone": "+91 80 4123 7890",
-  "contact_address": "4th Floor, Vidya Arcade, Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038",
-  "business_hours": "Mon \u2013 Sun: 8:00 AM \u2013 8:00 PM IST",
+  "contact_phone": "+1 (617) 555-0182",
+  "contact_address": "500 Boylston Street, Suite 410, Back Bay, Boston, MA 02116",
+  "business_hours": "Mon \u2013 Sat: 8:30 AM \u2013 7:30 PM EST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Student & Enquiry Data We Collect\nWhen you enquire about a course, book a demo class, or register for counselling on thrumble.coaching, we collect your name, email, phone number, preferred course or branch, academic background, and message details.\n\n## 2. Purpose of Collection\nYour information is stored securely in our institute ERP to schedule counselling sessions, assign demo classes, share fee structures, and communicate important batch announcements.\n\n## 3. Protection of Academic Records\nStudent attendance, examination attempts, fee receipts, and certificates are strictly restricted to authorized institute staff, faculty, and the respective student/guardian.\n\n## 4. No Unauthorized Sharing\nWe never sell student contact details to third-party telemarketers. Placement records are shared with verified hiring partners only with student consent.\n\n## 5. Contact & Data Requests\nReach our Academic Administration Desk at admissions@thrumble-coaching.com to update or remove your enquiry profile.",
-  "terms_of_service_content": "## 1. Admissions & Batch Allocation\nCourse fees, batch timings, and seat capacities displayed on this website reflect live data from thrumble.coaching ERP and remain subject to final admission confirmation and document verification.\n\n## 2. Demo Classes & Counselling\nFree demo sessions are subject to faculty availability and scheduled through our counselling desk after enquiry submission.\n\n## 3. Code of Academic Conduct\nEnrolled students agree to abide by classroom attendance norms, examination integrity policies, and LMS copyright guidelines restricting redistribution of study materials.\n\n## 4. Fee Installments & Refunds\nTuition fees, GST applicability, and refund windows are governed by the official Admission Policy issued at the time of enrollment.\n\n## 5. Governing Law\nThese terms are governed by the laws of India, subject to the jurisdiction of courts in Bengaluru, Karnataka.",
-  "footer_description": "Multi-branch coaching institute & learning ERP powering competitive exam prep, skill bootcamps, and career placements.",
+  "privacy_policy_content": "## 1. Student & Inquiry Data We Collect\nWhen you inquire about a program, book a trial class, or register for academic advising on thrumble.coaching, we collect your name, email, phone number, preferred program or center, academic background, and message details.\n\n## 2. Purpose of Collection\nYour information is stored securely in our academy ERP to schedule advising sessions, assign trial classes, share USD tuition plans, and communicate important cohort announcements.\n\n## 3. Protection of Academic Records (FERPA Aligned)\nStudent attendance, practice exam scores, tuition receipts, and completion certificates are strictly restricted to authorized academy staff, instructors, and the respective student or parent/guardian.\n\n## 4. No Unauthorized Sharing\nWe never sell student contact details to third-party marketers. Career placement records are shared with verified US hiring partners only with explicit student consent.\n\n## 5. Contact & Data Requests\nReach our Academic Administration Desk at admissions@thrumble-coaching.com to update or delete your inquiry profile.",
+  "terms_of_service_content": "## 1. Admissions & Cohort Allocation\nProgram tuition (in USD), cohort timings, and seat capacities displayed on this website reflect live data from thrumble.coaching ERP and remain subject to final enrollment confirmation.\n\n## 2. Trial Classes & Advising\nFree trial sessions are subject to instructor availability and scheduled through our advising desk after inquiry submission.\n\n## 3. Code of Academic Conduct\nEnrolled students agree to abide by attendance standards, exam integrity policies, and LMS copyright guidelines restricting redistribution of proprietary study materials.\n\n## 4. Tuition Installments & Refunds\nTuition fees, installment schedules, and refund windows are governed by the official Enrollment Agreement issued at the time of registration.\n\n## 5. Governing Law\nThese terms are governed by the laws of the Commonwealth of Massachusetts and applicable US Federal law, subject to the jurisdiction of courts in Suffolk County, Massachusetts.",
+  "footer_description": "US test prep, academic mentorship & career academy ERP powering SAT, ACT, MCAT, GMAT, and engineering cohorts.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/coaching-erp",
     "twitter": "https://x.com/coaching_erp",
@@ -262,74 +262,74 @@ export const FALLBACK_ERP: Record<string, any> = {
   "categories": [
     {
       "id": 1,
-      "name": "Engineering & Tech",
+      "name": "Engineering & AI",
       "slug": "tech",
-      "description": "Full-stack, Cloud & AI career bootcamps"
+      "description": "Full-stack, Cloud & GenAI career accelerators"
     },
     {
       "id": 2,
-      "name": "Competitive Exams",
+      "name": "College & Grad Test Prep",
       "slug": "competitive",
-      "description": "JEE, NEET & National Entrance coaching"
+      "description": "SAT, ACT, MCAT, LSAT & AP exam mastery"
     },
     {
       "id": 3,
-      "name": "Finance & Commerce",
+      "name": "Business & Finance",
       "slug": "finance",
-      "description": "CA Foundation, CFA & Analytics"
+      "description": "GMAT Focus, GRE, CFA & Financial Modeling"
     }
   ],
   "courses": [
     {
       "id": 1,
       "category_id": 1,
-      "name": "Full-Stack Enterprise Web & Cloud Bootcamp",
+      "name": "Full-Stack Software & Cloud Engineering Bootcamp",
       "code": "FSW-2026",
       "duration_value": 6,
       "duration_unit": "months",
       "delivery_mode": "hybrid",
-      "base_fee": 48000,
-      "total_fee": 56640,
-      "description": "Hands-on TypeScript, Next.js, Laravel, Docker & system design with live capstone projects.",
+      "base_fee": 3600,
+      "total_fee": 3600,
+      "description": "Hands-on TypeScript, Next.js, Node.js, Docker & system design with live production capstones.",
       "status": "active"
     },
     {
       "id": 2,
       "category_id": 2,
-      "name": "JEE Main & Advanced 1-Year Rank Booster",
-      "code": "JEE-RB26",
-      "duration_value": 12,
-      "duration_unit": "months",
-      "delivery_mode": "offline",
-      "base_fee": 85000,
-      "total_fee": 100300,
-      "description": "Intensive Physics, Chemistry, and Mathematics daily practice with weekly CBT rank tests.",
+      "name": "SAT & ACT 99th-Percentile Mastery Track",
+      "code": "SAT-1600",
+      "duration_value": 16,
+      "duration_unit": "weeks",
+      "delivery_mode": "hybrid",
+      "base_fee": 1450,
+      "total_fee": 1450,
+      "description": "Adaptive Digital SAT & ACT math, reading, and writing drills with weekly proctored mock exams.",
       "status": "active"
     },
     {
       "id": 3,
-      "category_id": 1,
-      "name": "Applied Data Science & GenAI Engineering",
-      "code": "DS-AI26",
-      "duration_value": 5,
-      "duration_unit": "months",
+      "category_id": 2,
+      "name": "MCAT 520+ Intensive Pre-Med Prep",
+      "code": "MCAT-26",
+      "duration_value": 20,
+      "duration_unit": "weeks",
       "delivery_mode": "online",
-      "base_fee": 52000,
-      "total_fee": 61360,
-      "description": "Python, SQL, ML pipelines, LLM engineering, and production deployment mentorship.",
+      "base_fee": 2800,
+      "total_fee": 2800,
+      "description": "Comprehensive Biology, Biochemistry, CARS, and Psych/Soc review with 10 full-length AAMC-style tests.",
       "status": "active"
     },
     {
       "id": 4,
       "category_id": 3,
-      "name": "Chartered Accountancy Foundation Fast-Track",
-      "code": "CAF-2026",
-      "duration_value": 4,
-      "duration_unit": "months",
+      "name": "GMAT Focus & CFA Level I Fast-Track",
+      "code": "GMAT-26",
+      "duration_value": 14,
+      "duration_unit": "weeks",
       "delivery_mode": "hybrid",
-      "base_fee": 28000,
-      "total_fee": 33040,
-      "description": "Accounting, Mercantile Law, Quantitative Aptitude, and Economics with mock boards.",
+      "base_fee": 1950,
+      "total_fee": 1950,
+      "description": "Data Insights, Quantitative Reasoning, and financial modeling tailored for M7 MBA & finance candidates.",
       "status": "active"
     }
   ],
@@ -337,36 +337,36 @@ export const FALLBACK_ERP: Record<string, any> = {
     {
       "id": 1,
       "course_id": 1,
-      "name": "FSW Morning Alpha Batch",
+      "name": "FSW Morning Alpha Cohort",
       "code": "FSW-M01",
       "start_date": "2027-01-10",
-      "start_time": "08:30",
-      "end_time": "11:00",
-      "capacity": 40,
+      "start_time": "09:00",
+      "end_time": "11:30",
+      "capacity": 35,
       "delivery_mode": "hybrid",
       "status": "open"
     },
     {
       "id": 2,
       "course_id": 2,
-      "name": "JEE Target Evening Cohort",
-      "code": "JEE-E04",
+      "name": "Digital SAT Spring Evening Cohort",
+      "code": "SAT-E04",
       "start_date": "2027-01-15",
       "start_time": "16:30",
-      "end_time": "19:30",
-      "capacity": 60,
-      "delivery_mode": "offline",
+      "end_time": "19:00",
+      "capacity": 24,
+      "delivery_mode": "in-person",
       "status": "open"
     },
     {
       "id": 3,
       "course_id": 3,
-      "name": "GenAI Weekend Executive Batch",
-      "code": "AI-W02",
+      "name": "MCAT Weekend Executive Cohort",
+      "code": "MCAT-W02",
       "start_date": "2027-01-18",
       "start_time": "10:00",
       "end_time": "14:00",
-      "capacity": 35,
+      "capacity": 30,
       "delivery_mode": "online",
       "status": "open"
     }
@@ -374,25 +374,25 @@ export const FALLBACK_ERP: Record<string, any> = {
   "placements": [
     {
       "id": 1,
-      "company_name": "Atlassian India",
-      "job_title": "Associate Software Engineer",
-      "annual_package_lpa": 18.5,
+      "company_name": "Stripe (San Francisco, CA)",
+      "job_title": "Software Engineer",
+      "annual_package_lpa": 132000,
       "placement_date": "2026-10-12",
       "status": "placed"
     },
     {
       "id": 2,
-      "company_name": "Deloitte Digital",
+      "company_name": "Deloitte Consulting (Boston, MA)",
       "job_title": "Cloud & Data Analyst",
-      "annual_package_lpa": 12.4,
+      "annual_package_lpa": 115000,
       "placement_date": "2026-10-28",
       "status": "placed"
     },
     {
       "id": 3,
-      "company_name": "Razorpay",
+      "company_name": "HubSpot (Cambridge, MA)",
       "job_title": "Frontend Product Engineer",
-      "annual_package_lpa": 16.0,
+      "annual_package_lpa": 124000,
       "placement_date": "2026-11-05",
       "status": "placed"
     }
@@ -400,20 +400,20 @@ export const FALLBACK_ERP: Record<string, any> = {
   "branches": [
     {
       "id": 1,
-      "name": "Indiranagar Flagship Campus",
-      "code": "BLR-HQ",
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "phone": "+91 80 4123 7890",
+      "name": "Back Bay Flagship Center",
+      "code": "BOS-HQ",
+      "city": "Boston",
+      "state": "MA",
+      "phone": "+1 (617) 555-0182",
       "is_main": true
     },
     {
       "id": 2,
-      "name": "HSR Layout Tech Center",
-      "code": "BLR-HSR",
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "phone": "+91 80 4123 7891",
+      "name": "Downtown Austin Learning Hub",
+      "code": "ATX-DT",
+      "city": "Austin",
+      "state": "TX",
+      "phone": "+1 (512) 555-0194",
       "is_main": false
     }
   ]
