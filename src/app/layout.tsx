@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { BRAND_LOGO_TEXT } from "@/lib/defaults";
 
 const fontDisplay = Space_Grotesk({
   subsets: ["latin"],
@@ -21,9 +22,9 @@ const fontMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.coaching — US Test Prep, Academic Mentorship & Career Academy ERP",
+  title: `${BRAND_LOGO_TEXT} — US Test Prep, Academic Mentorship & Career Academy ERP`,
   description:
-    "Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 academic advising — connected directly to our thrumble.coaching Academy ERP.",
+    `Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 academic advising — connected directly to our ${BRAND_LOGO_TEXT} Academy ERP.`,
 };
 
 export default function RootLayout({

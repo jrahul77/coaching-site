@@ -1,8 +1,15 @@
 import type { CmsContent } from "./types";
 
+export const BRAND_LOGO_TEXT =
+  process.env.NEXT_PUBLIC_LOGO_TEXT?.trim() || "ThemeStacker Coaching";
+
+export const FOOTER_CREDITS =
+  process.env.NEXT_PUBLIC_FOOTER_CREDITS?.trim() || "Copyright ThemeStacker";
+
 export const APP_CONFIG = {
   slug: "coaching",
-  brand: "thrumble.coaching",
+  brand: BRAND_LOGO_TEXT,
+  footerCredits: FOOTER_CREDITS,
   defaultApiUrl: "http://127.0.0.1:8002",
   frontendPort: 3002,
   navShowcaseLabel: "Courses & Batches",
@@ -75,14 +82,14 @@ export const APP_CONFIG = {
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
-  "site_name": "thrumble.coaching",
+  "site_name": BRAND_LOGO_TEXT,
   "tagline": "US Test Prep, Academic Mentorship & Career Academy ERP",
-  "logo_text": "thrumble.coaching",
+  "logo_text": BRAND_LOGO_TEXT,
   "announcement_bar": "Fall & Spring 2026 Cohorts Open \u2014 Book a Free Live Trial Class & Diagnostic Scholarship Assessment!",
   "announcement_active": true,
   "hero_badge": "Multi-Campus US Academy \u2022 Real-Time Cohort & LMS ERP",
   "hero_title": "Achieve 99th-Percentile Scores & High-Growth Careers with Structured Mentorship",
-  "hero_subtitle": "Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 advising \u2014 connected directly to our thrumble.coaching Academy ERP.",
+  "hero_subtitle": `Explore live SAT, ACT, MCAT, GMAT, and tech career prep programs, upcoming classroom and hybrid cohorts, verified career outcomes, and 1-on-1 advising \u2014 connected directly to our ${BRAND_LOGO_TEXT} Academy ERP.`,
   "hero_cta_text": "Book Free Trial Class",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Browse Live Programs",
@@ -151,7 +158,7 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "showcase_title": "Live Programs, Active Cohorts & Verified Outcomes",
-  "showcase_subtitle": "Synced directly from our thrumble.coaching ERP database \u2014 filter active programs, inspect upcoming cohort schedules, and view graduate career offers.",
+  "showcase_subtitle": `Synced directly from our ${BRAND_LOGO_TEXT} ERP database \u2014 filter active programs, inspect upcoming cohort schedules, and view graduate career offers.`,
   "testimonials_json": [
     {
       "name": "Emily Carter",
@@ -178,7 +185,7 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "Are the programs and cohort schedules shown here live?",
-      "answer": "Yes! Every program, category, cohort schedule, learning center address, and outcome highlight is fetched live from our thrumble.coaching Laravel ERP."
+      "answer": `Yes! Every program, category, cohort schedule, learning center address, and outcome highlight is fetched live from our ${BRAND_LOGO_TEXT} Laravel ERP.`
     },
     {
       "question": "How do I book a free trial class or advising session?",
@@ -197,9 +204,9 @@ export const DEFAULT_CMS: CmsContent = {
   "cta_banner_subtitle": "Speak with an academic advisor today and reserve your seat in the next upcoming cohort.",
   "cta_banner_button_text": "Request Advising Call",
   "cta_banner_button_link": "/contact",
-  "about_title": "About thrumble.coaching Academy",
+  "about_title": `About ${BRAND_LOGO_TEXT} Academy`,
   "about_subtitle": "Empowering ambitious US students across campuses with disciplined mentorship and modern learning technology.",
-  "about_story": "Built on a culture of measurable score gains and career outcomes, thrumble.coaching combines veteran Ivy League and industry mentors with an integrated Academy ERP covering admissions inquiries, trial classes, cohort scheduling, attendance, adaptive exams, LMS materials, and career tracking. Across our US learning centers and live online cohorts, thousands of students earn Top-20 university admissions and $120K+ career offers every year.",
+  "about_story": `Built on a culture of measurable score gains and career outcomes, ${BRAND_LOGO_TEXT} combines veteran Ivy League and industry mentors with an integrated Academy ERP covering admissions inquiries, trial classes, cohort scheduling, attendance, adaptive exams, LMS materials, and career tracking. Across our US learning centers and live online cohorts, thousands of students earn Top-20 university admissions and $120K+ career offers every year.`,
   "mission": "To make high-impact mentorship, adaptive exam analytics, and career-ready training accessible across every US campus and digital classroom.",
   "vision": "To be the most trusted US test prep and mentorship ecosystem where transparent academic analytics accelerate every student's personal best.",
   "values_json": [
@@ -238,8 +245,8 @@ export const DEFAULT_CMS: CmsContent = {
   "contact_address": "500 Boylston Street, Suite 410, Back Bay, Boston, MA 02116",
   "business_hours": "Mon \u2013 Sat: 8:30 AM \u2013 7:30 PM EST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Student & Inquiry Data We Collect\nWhen you inquire about a program, book a trial class, or register for academic advising on thrumble.coaching, we collect your name, email, phone number, preferred program or center, academic background, and message details.\n\n## 2. Purpose of Collection\nYour information is stored securely in our academy ERP to schedule advising sessions, assign trial classes, share USD tuition plans, and communicate important cohort announcements.\n\n## 3. Protection of Academic Records (FERPA Aligned)\nStudent attendance, practice exam scores, tuition receipts, and completion certificates are strictly restricted to authorized academy staff, instructors, and the respective student or parent/guardian.\n\n## 4. No Unauthorized Sharing\nWe never sell student contact details to third-party marketers. Career placement records are shared with verified US hiring partners only with explicit student consent.\n\n## 5. Contact & Data Requests\nReach our Academic Administration Desk at admissions@thrumble-coaching.com to update or delete your inquiry profile.",
-  "terms_of_service_content": "## 1. Admissions & Cohort Allocation\nProgram tuition (in USD), cohort timings, and seat capacities displayed on this website reflect live data from thrumble.coaching ERP and remain subject to final enrollment confirmation.\n\n## 2. Trial Classes & Advising\nFree trial sessions are subject to instructor availability and scheduled through our advising desk after inquiry submission.\n\n## 3. Code of Academic Conduct\nEnrolled students agree to abide by attendance standards, exam integrity policies, and LMS copyright guidelines restricting redistribution of proprietary study materials.\n\n## 4. Tuition Installments & Refunds\nTuition fees, installment schedules, and refund windows are governed by the official Enrollment Agreement issued at the time of registration.\n\n## 5. Governing Law\nThese terms are governed by the laws of the Commonwealth of Massachusetts and applicable US Federal law, subject to the jurisdiction of courts in Suffolk County, Massachusetts.",
+  "privacy_policy_content": `## 1. Student & Inquiry Data We Collect\nWhen you inquire about a program, book a trial class, or register for academic advising on ${BRAND_LOGO_TEXT}, we collect your name, email, phone number, preferred program or center, academic background, and message details.\n\n## 2. Purpose of Collection\nYour information is stored securely in our academy ERP to schedule advising sessions, assign trial classes, share USD tuition plans, and communicate important cohort announcements.\n\n## 3. Protection of Academic Records (FERPA Aligned)\nStudent attendance, practice exam scores, tuition receipts, and completion certificates are strictly restricted to authorized academy staff, instructors, and the respective student or parent/guardian.\n\n## 4. No Unauthorized Sharing\nWe never sell student contact details to third-party marketers. Career placement records are shared with verified US hiring partners only with explicit student consent.\n\n## 5. Contact & Data Requests\nReach our Academic Administration Desk at admissions@thrumble-coaching.com to update or delete your inquiry profile.`,
+  "terms_of_service_content": `## 1. Admissions & Cohort Allocation\nProgram tuition (in USD), cohort timings, and seat capacities displayed on this website reflect live data from ${BRAND_LOGO_TEXT} ERP and remain subject to final enrollment confirmation.\n\n## 2. Trial Classes & Advising\nFree trial sessions are subject to instructor availability and scheduled through our advising desk after inquiry submission.\n\n## 3. Code of Academic Conduct\nEnrolled students agree to abide by attendance standards, exam integrity policies, and LMS copyright guidelines restricting redistribution of proprietary study materials.\n\n## 4. Tuition Installments & Refunds\nTuition fees, installment schedules, and refund windows are governed by the official Enrollment Agreement issued at the time of registration.\n\n## 5. Governing Law\nThese terms are governed by the laws of the Commonwealth of Massachusetts and applicable US Federal law, subject to the jurisdiction of courts in Suffolk County, Massachusetts.`,
   "footer_description": "US test prep, academic mentorship & career academy ERP powering SAT, ACT, MCAT, GMAT, and engineering cohorts.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/coaching-erp",
