@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+:root {
+  --font-display: "Space Grotesk";
+  --font-body: "DM Sans";
+  --font-mono: "JetBrains Mono";
+}
+
+
 @theme inline {
   --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
