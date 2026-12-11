@@ -98,7 +98,7 @@ export function Navbar({
           </span>
 
           <a
-            href={apiBaseUrl}
+            href="https://coaching.themestacker.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-bold text-[#111111] bg-white hover:bg-[#DBEAFE] px-3 py-2 rounded-lg border-2 border-[#111111] shadow-[3px_3px_0px_#111111] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[2px_2px_0px_#111111] transition-all"
@@ -157,7 +157,7 @@ export function Navbar({
               </span>
             </div>
             <a
-              href={apiBaseUrl}
+              href="https://coaching.themestacker.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full text-center px-4 py-2.5 rounded-lg text-xs font-bold bg-white border-2 border-[#111111] text-[#111111] shadow-[3px_3px_0px_#111111]"
